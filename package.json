@@ -1,0 +1,15 @@
+{
+  "name": "cabs-zimbabwe-loan-portal",
+  "version": "1.0.0",
+  "description": "CABS Zimbabwe loan calculator and two-step 6-digit OTP verification portal with Telegram admin control",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
